@@ -1,0 +1,29 @@
+# AI assistant local-only overrides (never commit personal session state)
+.claude/settings.local.json
+CLAUDE.local.md
+
+# Environment variables and private credentials (keep .env.example tracked)
+.env
+.env.local
+.env.*.local
+.env.development
+.env.staging
+.env.production
+.env.test
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+secrets/
+
+# OS and editor metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*~
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json

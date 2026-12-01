@@ -45,7 +45,7 @@ After receiving the user's answers, update the repository files in full:
      - Provide a numbered **Local Setup** procedure (<= 20 words per step, imperative verbs) ending with an explicit **Verification** step.
      - List essential development commands and reference `CLAUDE.md`, `docs/glossary.md`, `/tech-docs-standard`, and `/release-audit`.
 5. **`.gitignore`:**
-   - Create (or update) a `.gitignore` tailored to the selected tech stack, build artifacts, IDE/OS files, and secret files (`.env`, `.env.local`, `.env.*.local`, `*.pem`, `*.key`, `*.pfx`, `*.p12`, `secrets/`), while keeping `!.env.example` tracked.
+   - Extend the existing baseline `.gitignore` (preserving its Claude local file, secret, and OS exclusions) with stack-specific build, cache, and package rules for the chosen tech stack.
 
 ---
 

@@ -12,6 +12,7 @@ This template repository provides a standardized governance and documentation st
 - **`CLAUDE.md`:** The global project constitution that defines the tech stack, security invariants, and coding conventions.
 - **`AGENTS.md`:** The cross-tool entrypoint that connects Cursor, Codex, GitHub Copilot, and other AI assistants to `CLAUDE.md` and `.claude/skills/`.
 - **`docs/glossary.md`:** The controlled terminology dictionary compliant with **STN ISO 704** and **ASD-STE100** (bilingual `EN + SK` by default, configurable during setup).
+- **`.gitattributes` & `.gitignore`:** Cross-platform Git line-ending rules (`LF` default) and baseline exclusions for local AI session files and secrets.
 - **`.claude/settings.json`:** Baseline permission guardrails that block AI access to live `.env` files, private keys, and destructive Git commands.
 - **`.claude/skills/init-project/SKILL.md`:** An interactive one-time setup workflow (`/init-project`) that configures the template for a new project.
 - **`.claude/skills/release-audit/SKILL.md`:** A pre-release audit workflow (`/release-audit`) that checks dependency versions, configuration parity, and security rules.
